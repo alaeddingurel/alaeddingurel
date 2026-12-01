@@ -1,0 +1,15 @@
+# Run the panel in the background on login (Linux / WSL with systemd enabled).
+#   mkdir -p ~/.config/systemd/user && cp scripts/systemd/research-panel.service ~/.config/systemd/user/
+#   # edit WorkingDirectory below, then:
+#   systemctl --user daemon-reload && systemctl --user enable --now research-panel
+[Unit]
+Description=Research Panel (multi-agent research with Claude Code)
+
+[Service]
+WorkingDirectory=%h/alaeddingurel/research-panel
+ExecStart=%h/alaeddingurel/research-panel/.venv/bin/rp serve
+Restart=on-failure
+Environment=PATH=%h/.local/bin:/usr/local/bin:/usr/bin:/bin
+
+[Install]
+WantedBy=default.target

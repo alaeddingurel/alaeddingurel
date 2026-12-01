@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.pyc
+*.egg-info/
+.venv/
+.pytest_cache/
+# Web
+web/node_modules/
+web/dist/
+web/*.tsbuildinfo
+# Local data (default lives in ~/.research-panel, but RP_HOME may point here)
+.data/
+*.db
+*.db-wal
+*.db-shm
