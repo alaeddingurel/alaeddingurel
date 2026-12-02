@@ -367,7 +367,7 @@ a.list-item:hover, .list-item.clickable:hover { background: var(--surface-2); cu
 .toast-error { border-color: rgba(239, 68, 68, 0.6); }
 .progress { height: 6px; border-radius: 6px; background: var(--surface-3); overflow: hidden; display: flex; }
 .progress > span { display: block; height: 100%; }
-.stepper { display: flex; gap: 4px; align-items: stretch; overflow-x: auto; padding: 2px; }
+.stepper { display: flex; gap: 4px; align-items: stretch; overflow-x: auto; padding: 10px 2px 2px; }
 .stepper-item { flex: 1; min-width: 110px; padding: 8px 10px; border-radius: var(--radius-sm); border: 1px solid var(--border); background: var(--bg-2); font-size: 12px; position: relative; }
 .stepper-item.running { border-color: var(--accent); box-shadow: 0 0 0 3px var(--accent-soft); }
 .stepper-item.succeeded { border-color: rgba(34, 197, 94, 0.5); }

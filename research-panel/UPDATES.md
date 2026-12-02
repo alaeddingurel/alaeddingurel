@@ -5,6 +5,16 @@ What has been implemented, newest first. Each entry lists what changed, how it w
 
 ---
 
+## 2026-12-02 — UI fix
+
+### Fixed
+- Pipeline stepper: the "GATE" badges were clipped at the top (`.stepper` padding in `web/src/styles/index.css`).
+
+### Verification
+- Rebuilt the UI and checked the Pipelines page in a screenshot.
+
+---
+
 ## 2026-12-01 — v0.1.0: first release of the Research Panel
 
 ### Plan that was followed
