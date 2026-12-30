@@ -4,6 +4,7 @@
 
 - Cevaplar: [cevap_anahtari.md](cevap_anahtari.md)
 - Otomatik test için: [test_seti.jsonl](test_seti.jsonl) (cevapları da içerir, agent'a yalnızca `soru` alanını verin)
+- Birden çok raporla cevaplanan 20 ek soru: [coklu_rapor_sorulari.jsonl](coklu_rapor_sorulari.jsonl) (cevapları da içerir)
 - PDF linkleri ve dosya adları: [raporlar.json](raporlar.json)
 
 ## Raporlar
